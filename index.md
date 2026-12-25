@@ -7,7 +7,7 @@ profile_picture:
 
 **Postdoctoral Fellow** • Massachusetts Institute of Technology \\
 *Group*: [Computer Science and Artificial Intelligence Laboratory](https://www.csail.mit.edu/) \\
-*Advisors*: [Dr. John Guttag](https://people.csail.mit.edu/guttag/) and [Dr. Adrian Dalca](https://www.mit.edu/~adalca/)
+*Advisors*: [Dr. John Guttag](https://people.csail.mit.edu/guttag/) and [Dr. Adrian Dalca](https://adalca.github.io/)
 
 I am a METEOR postdoctoral fellow at MIT CSAIL. Previously, I completed my PhD at the Harvard-MIT Program in Health Sciences and Technology, advised by [Dr. Polina Golland](https://people.csail.mit.edu/polina/). 
 
